@@ -111,9 +111,13 @@ The following results were verified during the project:
 - Security testing and troubleshooting
 - Technical documentation
 
-## Project Documentation
+## Project Documentation and Evidence
 
-The detailed project report, network diagram, and selected configuration screenshots will be added to this repository.
+The repository includes the complete project report, network topology diagram, and selected screenshots documenting the lab architecture, security configurations, and verification tests.
+
+- **Project Report:** See the `docs/` folder.
+- **Network Topology:** See the `network/` folder.
+- **Configuration Screenshots:** See the `screenshots/` folder.
 
 ## Future Improvements
 
